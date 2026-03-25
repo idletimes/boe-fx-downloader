@@ -1,0 +1,23 @@
+{
+  "currency_pairs": [
+    {
+      "currency": "US Dollar",
+      "code": "USD",
+      "min_date": "2020-01-01"
+    },
+    {
+      "currency": "Euro",
+      "code": "EUR",
+      "min_date": "2020-01-01"
+    },
+    {
+      "currency": "Australian Dollar",
+      "code": "AUD",
+      "min_date": "2020-01-01"
+    }
+  ],
+  "base_currency": "GBP",
+  "output_dir": "data",
+  "raw_cache_dir": "data/raw",
+  "request_delay_seconds": 0.5
+}
